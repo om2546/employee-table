@@ -14,6 +14,9 @@ export interface Employee {
 
 const STORAGE_KEY = 'company_employees';
 const DEFAULT_EMPLOYEES: Employee[] = [
+  { id: 1, name: 'Alice Johnson', position: 'Software Engineer', department: 'IT', email: 'alice.johnson@example.com', phone: '123-456-7890' },
+  { id: 2, name: 'Bob Smith', position: 'Project Manager', department: 'IT', email: 'bob.smith@example.com', phone: '123-456-7891' },
+  { id: 3, name: 'Charlie Brown', position: 'Designer', department: 'Marketing', email: 'charlie.brown@example.com', phone: '123-456-7892' }
 ];
 
 
